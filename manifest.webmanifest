@@ -1,0 +1,15 @@
+{
+  "name": "Férias de brincar",
+  "short_name": "Brincar",
+  "description": "Brincadeiras diárias para uma criança de 2 anos nas férias.",
+  "lang": "pt-BR",
+  "start_url": "./#hoje",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf7",
+  "theme_color": "#ffd23f",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
